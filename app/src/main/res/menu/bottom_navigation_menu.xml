@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/browserFragment"
+        android:icon="@drawable/ic_tab"
+        android:title="@string/tab" />
+
+    <item
+        android:id="@+id/progressFragment"
+        android:icon="@drawable/ic_progress"
+        android:title="@string/progress" />
+
+    <item
+        android:id="@+id/downloadsFragment"
+        android:icon="@drawable/ic_finished"
+        android:title="@string/finished" />
+
+</menu>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/browserFragment">
+
+    <fragment
+        android:id="@+id/browserFragment"
+        android:name="video.best.ultravideodownloader.ui.browser.BrowserFragment"
+        android:label="@string/browser" />
+
+    <fragment
+        android:id="@+id/progressFragment"
+        android:name="video.best.ultravideodownloader.ui.progress.ProgressFragment"
+        android:label="@string/progress" />
+
+    <fragment
+        android:id="@+id/sitePickerFragment"
+        android:name="video.best.ultravideodownloader.ui.sitepicker.SitePickerFragment"
+        android:label="@string/site_picker">
+        <action
+            android:id="@+id/action_sitePickerFragment_to_feedFragment"
+            app:destination="@id/feedFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/feedFragment"
+        android:name="video.best.ultravideodownloader.ui.feed.FeedFragment"
+        android:label="@string/feed" />
+
+    <fragment
+        android:id="@+id/videoDetailFragment"
+        android:name="video.best.ultravideodownloader.ui.videodetail.VideoDetailFragment"
+        android:label="@string/video_detail" />
+
+    <fragment
+        android:id="@+id/downloadsFragment"
+        android:name="video.best.ultravideodownloader.ui.downloads.DownloadsFragment"
+        android:label="@string/downloads" />
+
+    <fragment
+        android:id="@+id/galleryFragment"
+        android:name="video.best.ultravideodownloader.ui.gallery.GalleryFragment"
+        android:label="@string/gallery" />
+
+</navigation>
